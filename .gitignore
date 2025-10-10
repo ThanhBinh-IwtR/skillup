@@ -28,7 +28,7 @@ coverage.xml
 
 
 # Media files (if containing user uploads with sensitive data)
-media/
+
 # Uncomment the line below if you want to track media files
 # !media/.gitkeep
 
